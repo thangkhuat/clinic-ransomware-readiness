@@ -1,0 +1,18 @@
+# Secrets and credentials
+.env
+*.env
+*.key
+*.pem
+*.pfx
+secrets/
+credentials*
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Working files that may hold real data, never commit
+drafts-private/
+*-raw.*
