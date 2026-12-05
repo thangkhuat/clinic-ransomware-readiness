@@ -65,6 +65,7 @@ About 85 employees (around 60 on shift on a typical day) plus visiting doctors.
 - One site network, **segmented**: clinical devices, hospital PCs and staff Wi-Fi are on separate segments of the same infrastructure.
 - **Guest Wi-Fi** is separate from the staff network.
 - Internet access is required for WattleBook, WattleChart and Microsoft 365.
+![Wattle Grove Hospital network diagram](wattle-grove-network.png)
 
 ## IT support
 
@@ -89,3 +90,4 @@ These feed the risk register (`02-risk-register/`) and the Essential Eight asses
 | 5 | Backups undocumented and restores untested | Ransomware recovery may fail when it matters most |
 | 6 | Outsourced IT provider has remote access | Third-party (supply chain) access path into the network |
 | 7 | Staff phones on the staff Wi-Fi | Unmanaged devices inside the network, even though segmented |
+| 8 | Single internet link and firewall; theatre schedule and charts are cloud-only | An outage stops WattleBook and WattleChart, with the same effect on lists as ransomware |
